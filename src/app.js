@@ -40,7 +40,7 @@ const createApp = (auth) => {
     app.use("/api/quotation", QuotationRoute);
 
     app.get("/", (req, res) => {
-        res.send("M traders server is running successfully");
+        res.send("M traders Last LLC server is running successfully");
     });
 
     app.use((err, req, res, next) => {
