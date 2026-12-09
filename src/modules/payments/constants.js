@@ -1,6 +1,7 @@
 export const GATEWAYS = Object.freeze({
     ALLPAYPAYZ: "ALLPAYPAYZ",
     UTPIA: "UTPIA",
+    BOUNCE: "BOUNCE",
 });
 
 export const PAYMENT_STATUS = Object.freeze({
