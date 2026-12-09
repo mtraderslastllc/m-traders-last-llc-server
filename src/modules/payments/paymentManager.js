@@ -24,6 +24,7 @@ import {
 } from "./gatewayRegistry.js";
 import { allpaypayzGateway } from "./gateways/allpaypayz.gateway.js";
 import { utpiaGateway } from "./gateways/utpia.gateway.js";
+import { bounceGateway } from "./gateways/bounce.gateway.js";
 
 const CONFIG_KEY = "default";
 const AMOUNT_TOLERANCE = 0.01;
@@ -414,3 +415,4 @@ export const getActiveGatewaySummary = async () => {
 // Adding a gateway later: create one strategy file, add its code to GATEWAYS, then register it on the next line.
 registerGateway(allpaypayzGateway);
 registerGateway(utpiaGateway);
+registerGateway(bounceGateway);
